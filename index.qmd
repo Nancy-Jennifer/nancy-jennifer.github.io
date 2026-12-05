@@ -1,5 +1,17 @@
 ---
 title: ""
+pagetitle: "Portfolio | Performance & Decision Intelligence Analyst"
+description-meta: "Portfolio de Nancy Lee YIMBERE ALAPINI : projets en performance opérationnelle, Telecom QoS et ITSM, de la fiabilisation des données aux décisions mesurables."
+author-meta: "Nancy Lee YIMBERE ALAPINI"
+
+open-graph:
+  title: "Portfolio | Performance & Decision Intelligence Analyst"
+  description: "Découvrez les projets de Nancy Lee YIMBERE ALAPINI en performance opérationnelle, Telecom QoS et ITSM : conception de KPI, analyse des écarts et transformation des constats en décisions mesurables."
+  image: "assets/banners/Home-banniere.png"
+  image-alt: "Portfolio de Nancy Lee YIMBERE ALAPINI, Performance & Decision Intelligence Analyst"
+  locale: "fr_FR"
+  site-name: "Nancy Lee YIMBERE ALAPINI"
+
 page-layout: full
 title-block-style: none
 ---
